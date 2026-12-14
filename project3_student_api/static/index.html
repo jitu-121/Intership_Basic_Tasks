@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Management</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <div class="container">
+    <h2>Student Management</h2>
+
+    <div class="row">
+      <input id="studentId" type="number" placeholder="ID">
+      <input id="studentName" type="text" placeholder="Name">
+      <input id="studentAge" type="number" placeholder="Age">
+      <input id="studentCourse" type="text" placeholder="Course">
+      <button id="saveBtn" onclick="saveStudent()">Add Student</button>
+      <button id="cancelBtn" class="secondary" onclick="resetForm()" style="display:none;">Cancel</button>
+    </div>
+
+    <div id="status" class="status">Ready</div>
+
+    <div class="row">
+      <input id="searchName" type="text" placeholder="Search by name" oninput="loadStudents()">
+      <select id="sortOrder" onchange="loadStudents()">
+        <option value="">Sort by age: None</option>
+        <option value="asc">Sort by age: Ascending</option>
+        <option value="desc">Sort by age: Descending</option>
+      </select>
+    </div>
+
+    <table>
+      <thead>
+        <tr>
+          <th>ID</th>
+          <th>Name</th>
+          <th>Age</th>
+          <th>Course</th>
+          <th>Actions</th>
+        </tr>
+      </thead>
+      <tbody id="studentTable"></tbody>
+    </table>
+  </div>
+
+  <script src="/static/script.js"></script>
+</body>
+</html>

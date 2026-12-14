@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Sentiment Analysis</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <div class="card">
+    <h2>AI Sentiment Analysis</h2>
+
+    <label for="singleText">Single Text Prediction</label>
+    <textarea id="singleText" rows="3" placeholder="I love Artificial Intelligence."></textarea>
+    <button onclick="predictSingle()">Analyze Text</button>
+    <div id="singleOutput" class="output">Single prediction will appear here</div>
+
+    <label for="batchText">Batch Prediction (one text per line)</label>
+    <textarea id="batchText" rows="4" placeholder="I love AI.&#10;This movie is terrible."></textarea>
+    <button onclick="predictBatch()">Analyze Batch</button>
+    <div id="batchOutput" class="output">Batch predictions will appear here</div>
+  </div>
+  <script src="/static/script.js"></script>
+</body>
+</html>
